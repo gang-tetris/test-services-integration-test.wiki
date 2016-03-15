@@ -1,0 +1,1 @@
+Here should be description of Docker Swarm configuration for test project cluster run.
